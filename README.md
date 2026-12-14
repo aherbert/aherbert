@@ -1,4 +1,4 @@
 Alex Herbert (@aherbert)
 
-- 🔭 I’m currently working on high content microscopy analysis pipelines
-- 💬 Ask me about my involvement in the open-source community
+- I’m currently working on high-content imaging analysis
+- Ask me about my involvement in the open-source community
